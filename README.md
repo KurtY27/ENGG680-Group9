@@ -6,13 +6,11 @@ How much do diet and lifestyle variables add to demographic predictors of curren
 
 | File | Role |
 | --- | --- |
-| Training workbook · `NHANES_train_20261112_233643_788287.xlsx` | Cleaned NHANES 2017–March 2020 data used for model fitting, cross-validation and threshold selection. |
-| Independent test workbook · `NHANES_test_20261112_233643_788287.xlsx` | Cleaned August 2021–August 2023 data used to evaluate the locked models. |
-| Merged raw workbook · `NHANES_merged_raw.xlsx` | Source merge and file checks in the `All_data` and `File_checks` sheets. |
-| Training EDA workbook · `NHANES_train_EDA_20261114_113517_887370.xlsx` | Descriptive checks, including class balance, predictor summaries and correlations. |
+| [Training workbook](data/NHANES_train_20261112_233643_788287.xlsx) | Cleaned NHANES 2017–March 2020 data used for model fitting, cross-validation and threshold selection. |
+| [Independent test workbook](data/NHANES_test_20261112_233643_788287.xlsx) | Cleaned August 2021–August 2023 data used to evaluate the locked models. |
+| Merged raw workbook (supplied separately) | Source merge and file checks in the `All_data` and `File_checks` sheets. |
+| [Training EDA workbook](data/NHANES_train_EDA_20261114_113517_887370.xlsx) | Descriptive checks, including class balance, predictor summaries and correlations. |
 | [Test results and figures](output/) | Independent-test metrics, confusion matrices and ROC curves for all three algorithms. |
-
-All four workbooks are supplied separately. Create a folder named `data/` at the repository root and place the two cleaned workbooks in `data/` using the exact filenames above. The merged raw workbook documents the source merge and is optional for running the models.
 
 Use the `Data` sheets in the two cleaned workbooks. Their `Feature_dictionary` sheets define the columns. The notebooks start from the cleaned workbooks. Keep both filenames and the training row order intact to reproduce the shared fold assignments.
 
